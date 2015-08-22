@@ -33,7 +33,7 @@ result: a list of string containing the title "Fight Club"
 * Florence Fight Club (2010)
 ...
 
-You can get more information about the movie "Fight Club" if you use the GetMovieInfo function.
+You can get more information about the movie "Fight Club" if you use the **GetMovieInfo** method.
 
 type:
 
@@ -50,3 +50,20 @@ and then
     fightClub.Plot
 
 to get only the plot of the movie.
+
+## MovieInfo - Available Properties
+
+* Title
+* Year
+* Rated
+* Released
+* RunTime
+* Genre
+* Director
+* Writer
+* Actors
+* Plot
+* Language
+* Country
+* Awards
+* Rating
