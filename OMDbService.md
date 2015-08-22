@@ -1,5 +1,5 @@
 ##The Setup
-In order to use the OMdb Service you will need to create an instance of type IMovieService and initiate it like so:
+In order to use the OMDb Service you will need to create an instance of type IMovieService and initiate it like so:
 
     static void Main() {
     IMovieService service = MovieServiceFactory.GetMovieService(MovieServiceFactory.OMDB);    
