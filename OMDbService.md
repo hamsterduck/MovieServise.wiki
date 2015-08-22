@@ -42,6 +42,7 @@ type:
 result: A MovieInfo object containing strings that represent info about the movie. You can present the object as a whole or pick a specific field to view by calling its property.
 
 type:
+
     MovieInfo fightClub = service.GetMovieInfo("Fight Club");
 
 and then 
