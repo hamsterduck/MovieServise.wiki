@@ -39,8 +39,8 @@ You can get more information about the movie "Fight Club" if you use the **GetMo
 ###Examples
 
 type:
-
-   services.GetMovieInfo("Fight Club");
+    
+    services.GetMovieInfo("Fight Club");
 
 result: A MovieInfo object containing strings that represent info about the movie. You can present the object as a whole or pick a specific field to view by calling its property.
 
