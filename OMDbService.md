@@ -36,7 +36,7 @@ result: a list of string containing the title "Fight Club"
 ##GetMovieInfo(movieTitle)
 You can get more information about the movie "Fight Club" if you use the **GetMovieInfo** method.
 
-##Examples
+###Examples
 
 type:
 
