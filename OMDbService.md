@@ -14,13 +14,13 @@ That's about it. You are good to go.
 ##SearchMovie(movieTitle)
 Now, you can use the instance you created to invoke the method **SearchMovie**.
 
-###Examples
+###Example
 Lets say you want to find the movie "Fight Club" (David Fincher, 1999). 
 The **SearchMovie** method receives a string, representing the movie title. In our case, the string is "Fight Club". The function return a list of movies that go by the title "Fight Club" with their release year.
 
 type:
 
-    service.SearchMovie("Fight Club");
+   services.SearchMovie("Fight Club");
 
 result: a list of string containing the title "Fight Club"
 
