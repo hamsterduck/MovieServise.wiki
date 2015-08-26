@@ -20,7 +20,7 @@ The **SearchMovie** method receives a string, representing the movie title. In o
 
 type:
 
-   services.SearchMovie("Fight Club");
+    services.SearchMovie("Fight Club");
 
 result: a list of string containing the title "Fight Club"
 
