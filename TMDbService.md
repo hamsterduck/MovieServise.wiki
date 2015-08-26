@@ -74,3 +74,5 @@ to get only the plot of the movie.
 * Country
 * Awards
 * Rating
+
+*Keep in mind that not all information is available in all the movies . 
