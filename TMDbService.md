@@ -14,8 +14,12 @@ That's about it. You are good to go.
 ##Authentication
 To gain access to certain functionality of the TMDB service a session ID is required.
 You can receive a session ID using a valid TMDB user name and password. you should use the method
-service.Authenticate("yourUserName", "yourPassword") providing a valid TMDB user name and password. 
-    
+Authenticate providing a valid TMDB user name and password. 
+
+type:
+
+    service.Authenticate("yourUserName", "yourPassword")
+
 ##Searching for a movie
 Now, you can use the instance you created to invoke the method **SearchMovie**.
 
