@@ -18,7 +18,7 @@ Authenticate providing a valid TMDB user name and password.
 
 type:
 
-    service.Authenticate("yourUserName", "yourPassword")
+    service.Authenticate("yourUserName", "yourPassword");
 
 ##Searching for a movie
 Now, you can use the instance you created to invoke the method **SearchMovie**.
