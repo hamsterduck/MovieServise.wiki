@@ -18,9 +18,9 @@ You can receive a session ID using a valid TMDB user name and password. you shou
 
 type:
 
-    service.Authenticate("yourUserName", "yourPassword");
+    service.Authenticate(yourUserName, yourPassword);
 
-##Searching for a movie
+##SearchMovie(movieTitle)
 Now, you can use the instance you created to invoke the method **SearchMovie**.
 
 ###Examples
@@ -42,10 +42,12 @@ result: a list of string containing the title "Fight Club"
 * Florence Fight Club (2010)
 ...
 
+##GetMovieInfo(movieTitle)
 You can get more information about the movie "Fight Club" if you use the **GetMovieInfo** method.
 The method searches your request using the service.SearchMovie() method and return the info of the first 
 movie in the list of the results. 
 
+###Examples
 type:
 
    services.GetMovieInfo("Fight Club");
