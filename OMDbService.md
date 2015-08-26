@@ -11,7 +11,7 @@ In order to use the OMDb Service you will need to create an instance of type IMo
 
 That's about it. You are good to go.  
     
-##Searching for a movie
+##SearchMovie()
 Now, you can use the instance you created to invoke the method **SearchMovie**.
 
 ###Examples
@@ -33,6 +33,7 @@ result: a list of string containing the title "Fight Club"
 * Florence Fight Club (2010)
 ...
 
+###GetMovieInfo()
 You can get more information about the movie "Fight Club" if you use the **GetMovieInfo** method.
 
 type:
