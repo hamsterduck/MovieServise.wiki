@@ -50,7 +50,7 @@ movie in the list of the results.
 ###Example
 type:
 
-   services.GetMovieInfo("Fight Club");
+    services.GetMovieInfo("Fight Club");
 
 result: A MovieInfo object containing strings that represent info about the movie. You can present the object as a whole or pick a specific field to view by calling its property.
 
