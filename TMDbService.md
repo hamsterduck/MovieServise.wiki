@@ -23,7 +23,7 @@ type:
 ##SearchMovie(movieTitle)
 Now, you can use the instance you created to invoke the method **SearchMovie**.
 
-###Examples
+###Example
 Lets say you want to find the movie "Fight Club" (David Fincher, 1999). 
 The **SearchMovie** method receives a string, representing the movie title. In our case, the string is "Fight Club". The function return a list of movies that go by the title "Fight Club" with their release year.
 
@@ -47,7 +47,7 @@ You can get more information about the movie "Fight Club" if you use the **GetMo
 The method searches your request using the service.SearchMovie() method and return the info of the first 
 movie in the list of the results. 
 
-###Examples
+###Example
 type:
 
    services.GetMovieInfo("Fight Club");
