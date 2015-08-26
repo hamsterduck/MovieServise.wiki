@@ -39,6 +39,8 @@ result: a list of string containing the title "Fight Club"
 ...
 
 You can get more information about the movie "Fight Club" if you use the **GetMovieInfo** method.
+The method searches your request using the service.SearchMovie() method and return the info of the first 
+movie in the list of the results. 
 
 type:
 
