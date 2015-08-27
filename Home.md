@@ -11,3 +11,5 @@ We currently support two services: OMDb and TMDb.
 
 _Note that some methods in the TMDb service may require authentication. Read more about it in the TMDb section of this wiki_
 
+For more help with using the library watch our [MovieServiceDemo on YouTube](https://www.youtube.com/watch?v=S-qkVPpV-GY)
+
